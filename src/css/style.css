@@ -1,0 +1,253 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins';
+}
+
+body{
+  position: relative;
+}
+
+body::after{
+  content: "";
+  position: absolute;
+  top: 10px;
+  right: 170px;
+  width: 400px; 
+  height: 400px;
+  background-image: url("../img/loto-blue.png");
+  background-size: contain;
+  background-position: right top;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+div.page{
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 35px;
+}
+
+nav.nav-principal ul{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin-right: 70px;
+}
+
+nav.nav-principal a{
+  text-decoration: none;
+  color: #264065;
+  font-size: 14px;
+}
+
+nav.nav-principal a:hover{
+  color: black;
+}
+
+nav.nav-principal a.arrow::after{
+  content: "▾";
+  font-size: 1rem;
+  margin-left: 4px;
+  vertical-align: middle;
+  color: #1e355b;
+}
+
+
+ul.aside{
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 55px;
+  position: relative;
+}
+
+ul.aside::after{
+  content: "";
+  position: absolute;
+  top: -20px;
+  right: -120px;
+  width: 470px;
+  height: 550px;
+  background-color: #A9D6CB;
+  z-index: -1;
+}
+
+ul.aside a.underline{
+  color: #264065;
+  font-size: 14px;
+}
+
+ul.aside a.underline:hover{
+  color: black;
+}
+
+ul.aside a.buttom-header{
+  color: white;
+  text-decoration: none;
+  padding: 12px 17px;
+  background-color: #264065;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+ul.aside a.buttom-header:hover{
+  background-color: black;
+}
+
+div.autentication{
+  display: flex;
+  gap: 17px;
+}
+
+div.icons{
+  display: flex;
+  gap: 30px;
+}
+
+ul.aside img{
+  width: 17px;
+}
+
+
+main{
+  display: grid;
+  grid-template-columns: 60% 40%;
+  grid-template-rows: auto 70%;
+}
+
+
+
+section.hero .principal-text {
+  width: 78%;
+  z-index: 2;
+  margin-bottom: 30px;
+}
+
+section.hero::after {
+  content: "";
+  position: absolute;
+  top: -150px;
+  right: 0;
+  width: 1100px;
+  height: 1000px;
+  background-image: url('../img/hero-img.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: right center;
+  z-index: -1;
+}
+
+section.hero h1{
+  font-size: 45px;
+  color: #264065;
+}
+
+section.hero p{
+  color: #909090;
+  max-width: 85%;
+}
+
+
+
+section.hero div.buttons-hero{
+  display: flex;
+  align-items: center;
+}
+
+section.hero div.buttons-hero img{
+  width: 34px;
+  padding: 0px 12px;
+}
+
+section.hero div.buttons-hero a.button-hero{
+  text-decoration: none;
+  padding: 12px 17px;
+  background-color: #264065;
+  color: white;
+  border-radius: 25px;
+}
+
+section.hero div.buttons-hero a.button-hero:hover{
+  background-color: black;
+}
+
+section.hero div.buttons-hero a.button-play{
+  text-decoration: none;
+  color: #264065;
+}
+
+section.hero div.buttons-hero a.button-play:hover{
+  color: black;
+}
+
+section.items{
+  grid-area: 2 / 1 / span 1 / span 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 63%;
+  margin-bottom: 100px;
+}
+
+section.items article{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+  max-width: 25%;
+}
+section.items h2{
+  color: #264065;
+  font-size: 30px;
+}
+
+section.items p{
+  color: #909090;
+  font-size: 16px;
+}
+
+section.rigth{
+  grid-area: 2 / 2 / span 3 / span 1;
+  width: 100%;
+}
+
+div.testimony{
+  position: relative;
+  top: -125px;
+  height: 400px;
+}
+
+div.testimony div{
+  width: 230px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 15px;
+  padding: 17px;
+}
+
+div.testimony div p{
+  font-size: 14px;
+}
+
+div.testimony div img{
+  width: 23px;
+}
+
+div.testimony1{
+  position: absolute;
+  right: 0;
+}
+
+div.testimony2{
+  position: absolute;
+  bottom: 0;
+}
